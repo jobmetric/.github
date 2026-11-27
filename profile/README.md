@@ -126,6 +126,6 @@ and create better tools for developers.
 
   <p>Built for developers. Powered by open source.</p>
 
-  <a href="https://jobmetric.net">jobmetric.net</a>
+  <a href="https://jobmetric.github.io">jobmetric.github.io</a>
 
 </div>
